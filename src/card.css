@@ -1,0 +1,37 @@
+.cardForm {
+  border: 2px solid black;
+  width: 250px;
+  height: 200px;
+  position: relative;
+}
+
+.text {
+  position: absolute;
+  top: 7%;
+  left: 35%;
+}
+
+.price {
+  position: absolute;
+  top: 20%;
+  left: 35%;
+}
+
+.priceDecrement {
+  position: absolute;
+  top: 40%;
+  left: 36%;
+}
+
+.count {
+  display: inline;
+  position: absolute;
+  top: 32%;
+  left: 50%;
+}
+
+.priceIncrement {
+  position: absolute;
+  top: 40%;
+  left: 58%;
+}
